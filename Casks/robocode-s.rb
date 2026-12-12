@@ -3,16 +3,16 @@
 # Homebrew cask template for robocode-s: `release.sh cask VERSION`
 # fills in the version and the checksums of target/release-dist/VERSION/SHA256SUMS. It
 # belongs in a tap of its own (a repository homebrew-robocode-s with Casks/robocode-s.rb), after
-# the GitHub release v0.2.8 exists: `brew install --cask nhofsted/robocode-s/robocode-s`.
+# the GitHub release v0.2.9 exists: `brew install --cask nhofsted/robocode-s/robocode-s`.
 cask "robocode-s" do
-  version "0.2.8"
+  version "0.2.9"
 
   on_arm do
-    sha256 "dcaac91bdce1636eeee234b3780953788060ce303c9c5eae37281bd5ff749a8b"
+    sha256 "11fd72db6a618656e6bbe0af1d053fa411cb9f63a7a2d7ae420be1bc333a054c"
     url "https://github.com/nhofsted/robocode-s/releases/download/v#{version}/robocode-s-#{version}-macos-aarch64.app.zip"
   end
   on_intel do
-    sha256 "49c6f5097a6e336a570701ea7f514d69fed3037f24f72f26f5e8d6273a9ff1f9"
+    sha256 "2266e603c40f004253552439f3a37bf8a1116d97bd62627657bb0566a9de04f8"
     url "https://github.com/nhofsted/robocode-s/releases/download/v#{version}/robocode-s-#{version}-macos-x86_64.app.zip"
   end
 
